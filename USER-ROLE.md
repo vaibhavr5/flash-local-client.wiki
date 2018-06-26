@@ -27,3 +27,7 @@ Used for fetching the ads posted on craigslist based on category and displaying 
 3. In addition the admin can delete an user which will also delete all the ads posted by the user.
 4. Admin can also delete a particular ad posted by an user.
 5. Can view the ad posted by an user which will show the detailed ad description.
+
+## Anonymous User
+
+An user without being logged into our marketplace can search for products based on category and can also view the detailed ad description page. But on clicking the "click for more details" button will ask for login.
